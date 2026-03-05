@@ -1,0 +1,6 @@
+tender_id,bidder_id,tender_value,bid_value,award_status,submission_date,department,location
+TEND_00185,COMP_047,6473388,2005826,Lost,2023-08-09,Education,Chennai
+TEND_01227,COMP_088,6600634,2889664,Lost,2024-12-23,Education,Kolkata
+TEND_00406,COMP_050,4354572,2658275,Lost,2023-01-25,IT,Chennai
+TEND_00231,COMP_010,2284489,1423369,Lost,2024-06-11,Health,Bangalore
+TEND_00170,COMP_040,9574682,2135212,Lost,2023-07-01,Infrastructure,Kolkata
